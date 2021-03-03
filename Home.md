@@ -7,3 +7,6 @@ Other repositories of the project:
 - [FAnTom-docker-container](https://github.com/Center-of-Diagnostics-and-Telemedicine/FAnTom-docker-container) – docker container constructor.
 
 FAnTom depends on [XRAD](https://github.com/Center-of-Diagnostics-and-Telemedicine/xrad) and Qt libraries.
+
+See also:
+- [[Build under Linux]]
